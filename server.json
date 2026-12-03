@@ -116,7 +116,7 @@
    "isi": "anime",
    "nama": "Oploverz",
    "prioritas": 4,
-   "status": "terverifikasi hidup 2026-12-02 — alamat tidak berubah, daftar ongoing/completed musim terbaru lengkap",
+   "status": "diperiksa 2026-12-03 — situs hidup, /anime-list/ 314 judul TAPI daftar basi (tanpa judul musim terbaru), poster + halaman episode mati (301 ke beranda), video gagal jujur; 3 bug ekstraktor diperbaiki (beranda 24, cari, detail 26 episode)",
    "sub": "tercetak-di-gambar"
   },
   {
@@ -166,7 +166,7 @@
    "isi": "anime",
    "nama": "Animein",
    "prioritas": 9,
-   "status": "BERUBAH BENTUK (periksa 2026-12-02): situs kini hanya halaman unduh aplikasi ANIMEIN (APK 5.0.0), bukan situs streaming web — diturunkan ke prioritas terakhir; jalur ambil videonya perlu dibedah ulang lewat aplikasinya sebelum dipakai",
+   "status": "diperiksa 2026-12-03 — situs masih pemeliharaan, API diblokir Cloudflare dari VM; klien API baru dibuat dari peta endpoint plugin CloudStream publik (belum terverifikasi dari APK), jumlah judul tidak terverifikasi; penentu akhir tes di HP",
    "sub": "ikut-sumber"
   }
  ],
