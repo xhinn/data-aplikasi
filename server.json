@@ -168,6 +168,16 @@
    "prioritas": 9,
    "status": "diperiksa 2026-12-03 — situs masih pemeliharaan, API diblokir Cloudflare dari VM; klien API baru dibuat dari peta endpoint plugin CloudStream publik (belum terverifikasi dari APK), jumlah judul tidak terverifikasi; penentu akhir tes di HP",
    "sub": "ikut-sumber"
+  },
+  {
+   "baseUrl": "https://hianimes.se",
+   "bentuk": "api",
+   "id": "zokoanime",
+   "isi": "anime",
+   "nama": "ZokoAnime",
+   "prioritas": 10,
+   "status": "rombak 2026-12-03 — sumber utama Animekit: katalog/cari/detail dari API Kitsu, video dari embed ZokoAnime (HiAnime); subtitle Indonesia penyedia bila ada, bila tidak terjemahan cache pabrik",
+   "sub": "indonesia"
   }
  ],
  "sumber_tingkat_2": [
@@ -213,4 +223,3 @@
  "ujiTelegramSaja": false,
  "apiUrl": "https://animekit-api.pages.dev"
 }
-
