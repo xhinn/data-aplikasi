@@ -1,0 +1,214 @@
+{
+ "_catatan": "DRAF format konfigurasi jauh untuk rombak Anime.id model AnibiPlay. Hasil riset 2026-11-23 (research_notes/sumber-tambahan-anime-sub-indo-20261122-1707/report.md). DIPERBARUI 2026-12-02 sesudah pemeriksaan langsung semua sumber: alamat yang pindah sudah diganti, yang mati dicoret ke daftar 'dibuang'. Domain situs sub Indo sering pindah; itulah alasan baseUrl ditaruh di berkas ini, bukan di kode aplikasi. CERMIN DIGANTI 2026-12-02: tanpa GitHub (akun disuspensi) — cermin kini Hugging Face + GitLab; cermin Cloudflare Pages menyusul sebagai cermin ketiga.",
+ "aturan": {
+  "kuramanime": {
+   "_catatan": "Nama kunci token di skrip Kuramanime. Bila situs mengganti nama kunci, perbaiki di sini — aplikasi tidak perlu diubah.",
+   "kunciAuth": "MIX_AUTH_ROUTE_PARAM",
+   "kunciKey": "MIX_AUTH_KEY",
+   "kunciParamServer": "MIX_STREAM_SERVER_KEY",
+   "kunciParamToken": "MIX_PAGE_TOKEN_KEY",
+   "kunciPrefixAuth": "MIX_PREFIX_AUTH_ROUTE_PARAM",
+   "kunciToken": "MIX_AUTH_TOKEN",
+   "serverDidukung": [
+    "kuramadrive",
+    "kuramadrive-v2"
+   ]
+  }
+ },
+ "aturan_global": {
+  "pindah_otomatis": true,
+  "simpan_salinan_sehat_terakhir": true,
+  "urutan_pintu": "langsung dulu, embed terakhir"
+ },
+ "cermin_konfigurasi": [
+  "https://raw.githubusercontent.com/xhinn/animekit-config/main/server.json",
+  "https://huggingface.co/datasets/Adityaan/fxymph9nl8qv/resolve/main/konfigurasi/server.json",
+  "https://gitlab.com/adiyth-projects-group/animeid-pintu/-/raw/main/server.json"
+ ],
+ "dibuang": [
+  {
+   "alasan": "ternyata situs baca manga, bukan video",
+   "id": "kiryuu"
+  },
+  {
+   "alasan": "khusus unduh batch, bukan streaming",
+   "id": "batchnime"
+  },
+  {
+   "alasan": "tidak ada bukti hidup 2026",
+   "id": "animenonton"
+  },
+  {
+   "alasan": "bukan situs — hanya nama fansub (isinya tampil di Kopidong)",
+   "id": "anixverse-situs"
+  },
+  {
+   "alasan": "bukan situs — hanya kanal Bilibili/TikTok",
+   "id": "dunia-donghua"
+  },
+  {
+   "alasan": "MATI (periksa 2026-12-02): storage.animekita.org tidak ditemukan, situs utama tinggal halaman kosong 'HALO DUNIA!', blog terakhir diperbarui Juni 2025",
+   "id": "animekita"
+  },
+  {
+   "alasan": "MATI (periksa 2026-12-02): domain neonime.vip diparkir dan ditawarkan untuk dijual; alamat pengganti belum ditemukan",
+   "id": "neonime"
+  },
+  {
+   "alasan": "khusus konten dewasa (hentai) sub Indo — tidak cocok sebagai sumber umum (periksa 2026-12-02)",
+   "id": "minioppai"
+  }
+ ],
+ "penjaga_kesehatan": {
+  "catatan": "Pelajaran dari ekstensi Aniyomi: riwayat perbaikannya didominasi 'Update baseUrl'. Alamat sumber WAJIB bisa diganti dari jauh.",
+  "periksa_berkala": true,
+  "periksa_terakhir": "2026-12-02",
+  "tandai_mati_di_konfigurasi": true
+ },
+ "pintu_embed_cadangan": [
+  "Filedon",
+  "MP4Upload",
+  "RubyVidHub",
+  "Pixeldrain",
+  "KrakenFiles",
+  "OK.ru",
+  "OtakuFiles"
+ ],
+ "sumber": [
+  {
+   "baseUrl": "https://v20.kuramanime.ing",
+   "bentuk": "langsung",
+   "id": "kuramanime",
+   "isi": "anime",
+   "nama": "Kuramanime (KuramaDrive)",
+   "prioritas": 1,
+   "status": "terverifikasi hidup 2026-12-02 — alamat tidak berubah, daftar anime musim berjalan lengkap",
+   "sub": "ikut-sumber"
+  },
+  {
+   "baseUrl": "https://otakudesu.blog",
+   "bentuk": "embed",
+   "id": "otakudesu",
+   "isi": "anime",
+   "nama": "Otakudesu",
+   "pemutar": "DesuStream (desustream.me)",
+   "prioritas": 2,
+   "status": "terverifikasi hidup 2026-12-02 — sangat aktif, episode baru terbit di hari pemeriksaan; situs menegaskan domain resminya hanya otakudesu.blog; url video terobfuscation — perlu langkah buka samaran",
+   "sub": "tercetak-di-gambar"
+  },
+  {
+   "baseUrl": "https://samehadaku.io",
+   "bentuk": "embed",
+   "cermin": [
+    "https://samehadaku.li"
+   ],
+   "id": "samehadaku",
+   "isi": "anime",
+   "nama": "Samehadaku",
+   "prioritas": 3,
+   "status": "PINDAH DOMAIN — terverifikasi 2026-12-02: samehadaku.care kini hanya halaman pengalihan; alamat aktif samehadaku.io (cermin samehadaku.li). PERINGATAN: samehadaku.sbs sudah diambil alih pihak lain (isi bukan anime) — JANGAN dipakai. Riwayat pindah domain 10+ kali — baseUrl wajib bisa diganti jauh",
+   "sub": "tercetak-di-gambar"
+  },
+  {
+   "baseUrl": "https://oploverz.org",
+   "bentuk": "campuran",
+   "id": "oploverz",
+   "isi": "anime",
+   "nama": "Oploverz",
+   "prioritas": 4,
+   "status": "terverifikasi hidup 2026-12-02 — alamat tidak berubah, daftar ongoing/completed musim terbaru lengkap",
+   "sub": "tercetak-di-gambar"
+  },
+  {
+   "baseUrl": "https://nontonanimeid.my.id",
+   "bentuk": "campuran",
+   "id": "nontonanimeid",
+   "isi": "anime+donghua",
+   "nama": "NontonAnimeID",
+   "prioritas": 5,
+   "status": "terverifikasi hidup 2026-12-02 — TAPI berubah corak: kini menonjolkan label (English Sub) dan rilisan terbaru didominasi donghua; porsi sub Indonesia perlu dicek per judul sebelum diandalkan",
+   "sub": "ikut-sumber"
+  },
+  {
+   "baseUrl": "https://anichin.co",
+   "bentuk": "langsung-hls",
+   "id": "anichin",
+   "isi": "donghua",
+   "nama": "Anichin",
+   "prioritas": 6,
+   "status": "PINDAH DOMAIN — terverifikasi 2026-12-02: anichin.stream MATI; fansub kini di anichin.co (situsnya sendiri menyatakan itu satu-satunya domain resmi). Hati-hati: banyak situs lain memakai nama Anichin dan saling mengklaim resmi",
+   "sub": "ikut-sumber"
+  },
+  {
+   "baseUrl": "https://kopidong.com",
+   "bentuk": "campuran",
+   "id": "kopidong",
+   "isi": "donghua",
+   "nama": "Kopidong (fansub Anixverse)",
+   "prioritas": 7,
+   "status": "terverifikasi hidup 2026-12-02 — alamat tidak berubah, donghua terbaru aktif dengan sinopsis Bahasa Indonesia",
+   "sub": "ikut-sumber"
+  },
+  {
+   "baseUrl": "https://kazefuri.top",
+   "bentuk": "belum-diketahui",
+   "id": "kazefuri",
+   "isi": "anime+donghua",
+   "nama": "Kazefuri",
+   "prioritas": 8,
+   "status": "hidup 2026-12-02 — halaman depan aktif mempromosikan streaming sub Indo 360p–4K, tapi kedalaman koleksi dan pemutarnya belum terverifikasi satu per satu",
+   "sub": "ikut-sumber"
+  },
+  {
+   "baseUrl": "https://animein.net",
+   "bentuk": "langsung",
+   "id": "animein",
+   "isi": "anime",
+   "nama": "Animein",
+   "prioritas": 9,
+   "status": "BERUBAH BENTUK (periksa 2026-12-02): situs kini hanya halaman unduh aplikasi ANIMEIN (APK 5.0.0), bukan situs streaming web — diturunkan ke prioritas terakhir; jalur ambil videonya perlu dibedah ulang lewat aplikasinya sebelum dipakai",
+   "sub": "ikut-sumber"
+  }
+ ],
+ "sumber_tingkat_2": [
+  {
+   "baseUrl": "https://animesail.org",
+   "catatan": "ada di CloudStream",
+   "id": "animesail",
+   "status": "terverifikasi hidup 2026-12-02 — katalog lengkap musim 2026 berlabel Sub Indo; situs hanya katalog + alamat pemutar pihak lain (tidak menyimpan video sendiri)"
+  },
+  {
+   "baseUrlPortal": "https://kuronime.net",
+   "baseUrlTonton": "https://kuronime.moe",
+   "catatan": "ada ekstensi Aniyomi",
+   "id": "kuronime",
+   "status": "terverifikasi hidup 2026-12-02 — portal kuronime.net/kuronime.link, halaman tonton di kuronime.moe (Telegram resmi aktif). kuronime.lol gagal dibuka"
+  },
+  {
+   "baseUrl": "https://nimegami.com",
+   "catatan": "ada ekstensi Aniyomi",
+   "id": "nimegami",
+   "status": "server hidup tapi isi belum terverifikasi (periksa 2026-12-02: HTTP 403 untuk pemeriksa)"
+  },
+  {
+   "baseUrl": "https://animasu.net",
+   "catatan": "ada di CloudStream",
+   "id": "animasu",
+   "status": "belum terverifikasi penuh (periksa 2026-12-02: domain hidup tapi hanya halaman pengalihan; lebih dikenal sebagai aplikasi APK)"
+  },
+  {
+   "catatan": "ada ekstensi Aniyomi — port logikanya",
+   "id": "animeindo",
+   "status": "BELUM TERVERIFIKASI (periksa 2026-12-02): semua alamat kandidat (.lol/.news/.asia/.fun) gagal dibuka; nama masih beredar di artikel"
+  },
+  {
+   "catatan": "ada di CloudStream",
+   "id": "anoboy",
+   "status": "BELUM TERVERIFIKASI (periksa 2026-12-02): tidak ada halaman anime yang berhasil dibuka; nama 'Anoboy' juga dipakai situs judi — alamat asli sulit dibedakan dari tiruan"
+  }
+ ],
+ "versi": 2,
+ "telegramToken": "9067123205:AAFxUtv4wNZrUG6TsNRPT9xXW39Gtsb_rPA",
+ "telegramChannel": "-1005698418425",
+ "ujiTelegramSaja": true
+}
