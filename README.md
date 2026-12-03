@@ -1,17 +1,17 @@
-# animekit-config
+# data-aplikasi
 
-Berkas konfigurasi jauh untuk aplikasi Animekit.
+Berkas data dan setelan jauh untuk aplikasi.
 
 ## Isi
 
-- `server.json` — daftar sumber, alamat cermin konfigurasi, setelan Telegram
+- `server.json` — daftar sumber, alamat cermin data, setelan Telegram
   (`telegramToken`, `telegramChannel`, `ujiTelegramSaja`).
 
 ## Cara kerja
 
 Aplikasi membaca `server.json` dari cermin, yang pertama:
 
-1. `https://raw.githubusercontent.com/xhinn/animekit-config/main/server.json`
+1. `https://raw.githubusercontent.com/xhinn/data-aplikasi/main/server.json`
 2. Hugging Face (`Adityaan/fxymph9nl8qv`, folder `konfigurasi`)
 3. GitLab (`adiyth-projects-group/animeid-pintu`)
 
